@@ -1,0 +1,114 @@
+/* General styling */
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f5f7fa;
+  margin: 0;
+  padding: 0;
+}
+
+/* Navbar */
+.navbar {
+  background-color: #0d6efd;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 30px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.navbar h2 {
+  margin: 0;
+  font-size: 22px;
+  letter-spacing: 0.5px;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  margin-left: 15px;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.navbar a:hover {
+  color: #dfe9ff;
+}
+
+/* Auth forms */
+.form-container {
+  width: 380px;
+  margin: 60px auto;
+  background: #fff;
+  padding: 35px 40px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.form-container h3 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #0d6efd;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0 15px 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+input:focus {
+  border-color: #0d6efd;
+  box-shadow: 0 0 4px #0d6efd60;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  background-color: #0d6efd;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background-color: #0056d2;
+}
+
+/* Dashboard */
+.dashboard {
+  max-width: 800px;
+  margin: 40px auto;
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+.task-item {
+  display: flex;
+  justify-content: space-between;
+  background: #f1f5ff;
+  border: 1px solid #cddafd;
+  padding: 12px 18px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+}
+
+.task-item button {
+  width: auto;
+  padding: 6px 10px;
+  font-size: 14px;
+  background-color: #dc3545;
+}
+
+.task-item button:hover {
+  background-color: #c82333;
+}
